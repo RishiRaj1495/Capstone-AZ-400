@@ -47,10 +47,37 @@ environments, and how to trigger the required failure demos).
 
 **TEAM 7 — VIT Bhopal**
 
-| Name | Registration No. |
-|---|---|
-| Yashvardhan Jain | 24BSA10128 |
-| Raksham Sharma | 24BSA10217 |
-| Neelmegh Patil | 24BCE10207 |
-| Rishi Raj | 24BCE10149 |
-
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/YashvardhanJain">
+        <img src="https://avatars.githubusercontent.com/YashvardhanJain" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Yashvardhan Jain"/><br/>
+        <sub><b>Yashvardhan Jain</b></sub><br/>
+        <sub>24BSA10128</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/RishiRaj1495">
+        <img src="https://avatars.githubusercontent.com/RishiRaj1495" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Rishi Raj"/><br/>
+        <sub><b>Rishi Raj</b></sub><br/>
+        <sub>24BCE10149</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/RakshamSharma">
+        <img src="https://avatars.githubusercontent.com/RakshamSharma" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Raksham Sharma"/><br/>
+        <sub><b>Raksham Sharma</b></sub><br/>
+        <sub>24BSA10217</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/NeelmeghPatil">
+        <img src="https://avatars.githubusercontent.com/NeelmeghPatil" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Neelmegh Patil"/><br/>
+        <sub><b>Neelmegh Patil</b></sub><br/>
+        <sub>24BCE10207</sub>
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
