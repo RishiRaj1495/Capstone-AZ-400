@@ -72,8 +72,8 @@ environments, and how to trigger the required failure demos).
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/NeelmeghPatil">
-        <img src="https://avatars.githubusercontent.com/NeelmeghPatil" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Neelmegh Patil"/><br/>
+      <a href="https://github.com/Neelmegh">
+        <img src="https://avatars.githubusercontent.com/Neelmegh" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Neelmegh Patil"/><br/>
         <sub><b>Neelmegh Patil</b></sub><br/>
         <sub>24BCE10207</sub>
       </a>
