@@ -42,3 +42,15 @@ environments, and how to trigger the required failure demos).
    staging slot (instant rollback target).
 6. Application Insights captures live telemetry from the deployed app; an Azure
    Monitor alert rule watches for failed requests.
+
+## Team
+
+**TEAM 7 — VIT Bhopal**
+
+| Name | Registration No. |
+|---|---|
+| Yashvardhan Jain | 24BSA10128 |
+| Raksham Sharma | 24BSA10217 |
+| Neelmegh Patil | 24BCE10207 |
+| Rishi Raj | 24BCE10149 |
+
