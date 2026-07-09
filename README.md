@@ -51,8 +51,8 @@ environments, and how to trigger the required failure demos).
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/YashvardhanJain">
-        <img src="https://avatars.githubusercontent.com/YashvardhanJain" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Yashvardhan Jain"/><br/>
+      <a href="https://github.com/NastyGeek01">
+        <img src="https://avatars.githubusercontent.com/NastyGeek01" width="80px" style="border-radius:50%; border: 2px solid #c8f135;" alt="Yashvardhan Jain"/><br/>
         <sub><b>Yashvardhan Jain</b></sub><br/>
         <sub>24BSA10128</sub>
       </a>
