@@ -1,5 +1,9 @@
 # AZ-400 Capstone — Full DevOps Lifecycle Showcase with Security and Observability Gates
 
+**Team:** TEAM 7
+**Program:** VIT Internship — Ethnus | Microsoft Certified: DevOps Engineer Expert (AZ-400) | May 2026 Batch
+**Project:** P20 — Capstone: Full DevOps Lifecycle Showcase with Security and Observability Gates
+
 Single coherent system demonstrating all five AZ-400 exam domains end-to-end.
 
 | Domain | How it's demonstrated |
