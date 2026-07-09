@@ -25,7 +25,7 @@ jobs:
           npx --yes htmlhint app/index.html
 
       - name: Secret scan gate (gitleaks)
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         # Fails the job (blocks the PR merge) if any secret pattern is found in the diff/history
