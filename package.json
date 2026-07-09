@@ -1,0 +1,12 @@
+{
+  "name": "az400-capstone-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AZ-400 Capstone: Full DevOps Lifecycle Showcase with Security and Observability Gates",
+  "scripts": {
+    "start": "npx serve app -l 8080"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Capstone Showcase</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; background:#0f172a; color:#f1f5f9; margin:0; padding:0; }
+    .wrap { max-width: 720px; margin: 60px auto; padding: 32px; }
+    .badge { display:inline-block; padding:6px 14px; border-radius:999px; font-weight:600; font-size:13px; letter-spacing:.5px; }
+    .badge.prod { background:#16a34a; color:#fff; }
+    .badge.staging { background:#f59e0b; color:#1e1e1e; }
+    h1 { font-size:28px; margin:20px 0 8px; }
+    p { color:#cbd5e1; line-height:1.5; }
+    button { margin-top:24px; padding:12px 20px; border:none; border-radius:8px; background:#6366f1; color:#fff; font-size:15px; cursor:pointer; }
+    button:hover { background:#4f46e5; }
+    .meta { margin-top:32px; font-size:12px; color:#64748b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge prod" id="envBadge">PRODUCTION</span>
+    <h1>AZ-400 Capstone — Full DevOps Lifecycle Showcase</h1>
+    <p>This page is deployed through a GitHub Actions pipeline with a security gate,
+       a manual approval gate, and a blue-green slot swap on Azure App Service.
+       It reports telemetry to Application Insights.</p>
+    <button id="ctaBtn">Track a business event</button>
+    <div class="meta">Build: <span id="buildId">local-dev</span></div>
+  </div>
+
+  <!-- Application Insights (Web) SDK -->
+  <script type="text/javascript">
+    !function(T,l,y){var S=T.location,k="script",D="instrumentationKey",C="ingestionendpoint",I="disableExceptionTracking",E="ai.device.",b="toLowerCase",w="crossOrigin",N="POST",e="appInsightsSDK",t=y.name||"appInsights";(y.name||T[e])&&(T[e]=t);var n=T[t]||function(d){var g=!1,f=!1,m={initialize:!0,queue:[],sv:"5",version:2,config:d};function v(e,t){var n={},a="Browser";return n[E+"os"]=a,m.sv&&(n[E+"osVer"]=m.sv),{time:function(){var e=new Date;function t(e){var t=""+e;return 1===t.length&&(t="0"+t),t}return e.getUTCFullYear()+"-"+t(1+e.getUTCMonth())+"-"+t(e.getUTCDate())+"T"+t(e.getUTCHours())+":"+t(e.getUTCMinutes())+":"+t(e.getUTCSeconds())+"."+((e.getUTCMilliseconds()/1e3).toFixed(3)+"").slice(2,5)+"Z"}(),iKey:e,name:"Microsoft.ApplicationInsights."+e.replace(/-/g,"")+"."+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var h=d.url||y.src;if(h){function a(e){var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var e={},t=d.connectionString;if(t)for(var n=t.split(";"),a=0;a<n.length;a++){var i=n[a].split("=");2===i.length&&(e[i[0][b]()]=i[1])}return e[C]||(r=e.endpointsuffix,e[k]=e.endpointsuffix?"https://dc."+(e.location?e.location+".":"")+r:e.k),e}(),c=s[D]||d[D]||"",u=s[C],p=u?u+"/v2/track":d.endpointUrl,(l=[]).push((n="SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)",a=t,i=p,(o=(new Date).getTime(),r="onerror",{time:o,message:n,mtype:"error",cause:a,uri:i,type:"error"})),m.queue.push(function(){m.trackPageView({})}),m.queue.push(function(){}),m)}function e(e,t){f||setTimeout(function(){!t&&m.core||a()},500)}var t=l.createElement(k),n=l.getElementsByTagName(k)[0];t.src=h,t[w]="anonymous",t.onload=e,t.onerror=a,t.onload=function(){e()},n.parentNode.insertBefore(t,n)}try{m.cookie=l.cookie}catch(e){}function i(e){for(;e.length;)!function(t){m[t]=function(){var e=arguments;g||m.queue.push(function(){m[t].apply(m,e)})}}(e.pop())}var r="track",o="TrackPage",s="TrackEvent";i([r+"Event",r+"PageView",r+"Exception",r+"Trace",r+"DependencyData",r+"Metric",r+"PageViewPerformance","start"+o,"stop"+o,"start"+s,"stop"+s,"addTelemetryInitializer","setAuthenticatedUserContext","clearAuthenticatedUserContext","flush"]),m.SeverityLevel={Verbose:0,Information:1,Warning:2,Error:3,Critical:4};var c=(d.extensionConfig||{}).ApplicationInsightsAnalytics||{};return!0!==d[I]&&!0!==c[I]&&i(["_"+(n="onerror")]),m}(y.cfg);(T[t]=n).queue&&0===n.queue.length&&n.trackPageView({})}(window,document,{
+      src: "https://js.monitor.azure.com/scripts/b/ai.2.min.js",
+      // Replace with your Application Insights connection string (from Key Vault / GitHub secret at build time)
+      cfg: { connectionString: "__APPINSIGHTS_CONNECTION_STRING__" }
+    });
+
+    document.getElementById("ctaBtn").addEventListener("click", function () {
+      if (window.appInsights) {
+        window.appInsights.trackEvent({ name: "checkout_completed_demo" });
+      }
+      alert("Custom event 'checkout_completed_demo' sent to Application Insights.");
+    });
+
+    document.getElementById("buildId").textContent = "__BUILD_ID__";
+  </script>
+</body>
+</html>
